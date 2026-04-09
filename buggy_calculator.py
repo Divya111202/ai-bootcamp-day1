@@ -22,14 +22,15 @@ def divide(a: float, b: float) -> float:
 def calculate(op: str, x: float, y: float) -> float:
     """Perform a calculation on x and y using the given operator."""
     if op == "add":
-        return add(x,y)
+        return add(x, y)
     elif op == "subtract":
-        return subtract(x,y)
+        return subtract(x, y)
     elif op == "multiply":
-        return multiply(x,y)
+        return multiply(x, y)
     elif op == "divide":
-        return divide(x,y)
-    raise ValueError(f"Unsupported operation: {op}")
+        return divide(x, y)
+    else:
+        raise ValueError(f"Unsupported operation: {op}")
 
 def main() -> None:
     """Demonstrate all calculator operations with sample inputs."""
